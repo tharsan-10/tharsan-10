@@ -70,13 +70,15 @@ mission: Build useful and secure technology.
 ---
 
 <!-- ==================== ACTIVITY MONITOR ==================== -->
+
 <div align="center">
 
 ### `03 // ACTIVITY MONITOR`
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=tharsan-10&bg_color=061A16&color=7CFFD0&line=20C997&point=FFFFFF&area=true&hide_border=true&custom_title=THARSAN%20%2F%20CONTRIBUTION%20ACTIVITY" width="100%" alt="GitHub contribution activity graph"/>
+<img src="https://ghchart.rshah.org/20C997/tharsan-10" alt="Tharsan's GitHub contribution chart" width="100%"/>
 
 </div>
+
 
 ---
 
