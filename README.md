@@ -104,7 +104,33 @@ mission: Build useful and secure technology.
 </div>
 
 ---
+---
 
+<div align="center">
+
+### `06 // TECHNOLOGY STACK`
+
+**PROGRAMMING LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,java,mysql" alt="HTML CSS JavaScript Python Java MySQL"/>
+
+<br/><br/>
+
+**FRAMEWORKS & DEVELOPMENT TOOLS**
+
+<img src="https://skillicons.dev/icons?i=react,git,github,vscode" alt="React Git GitHub VS Code"/>
+
+<br/><br/>
+
+**AREAS OF INTEREST**
+
+<img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-0B3D30?style=for-the-badge&logo=googlechrome&logoColor=7CFFD0"/>
+<img src="https://img.shields.io/badge/CYBERSECURITY-0B3D30?style=for-the-badge&logo=kalilinux&logoColor=7CFFD0"/>
+<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-0B3D30?style=for-the-badge&logo=openai&logoColor=7CFFD0"/>
+
+</div>
+
+---
 <!-- ==================== PROJECT ARCHIVE ==================== -->
 <div align="center">
 
