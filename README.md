@@ -137,16 +137,94 @@ mission: Build useful and secure technology.
 ### `06 // PROJECT ARCHIVE`
 
 
-
-| Project | Description | Primary technology |
-|---|---|---|
-| [BasicNetworkSniffer](https://github.com/tharsan-10/BasicNetworkSniffer) | Python-based network packet capture and analysis | Python / Scapy |
-| [secure_coding_review](https://github.com/tharsan-10/secure_coding_review) | Identifying and fixing secure-coding vulnerabilities | Python |
-| [phishing_awareness_website](https://github.com/tharsan-10/phishing_awareness_website) | Website for phishing and online-fraud awareness | HTML |
-| [StudentRegistrationSystem-JDBC](https://github.com/tharsan-10/StudentRegistrationSystem-JDBC) | Student registration using JDBC and MySQL | Java / MySQL |
-| [smartwastecollection](https://github.com/tharsan-10/smartwastecollection) | Smart waste collection project | Jupyter Notebook |
-</div>
 ---
+
+<div align="center">
+
+### `07 // PROJECT ARCHIVE`
+<sub>SELECTED PROJECTS • DEVELOPMENT LOG</sub>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Basic Network Sniffer
+
+Python-based network packet capture and analysis.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scapy-0B3D30?style=flat-square"/>
+
+[ACCESS REPOSITORY →](https://github.com/tharsan-10/BasicNetworkSniffer)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔐 Secure Coding Review
+
+Identifying security vulnerabilities and demonstrating secure coding practices.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cybersecurity-0B3D30?style=flat-square"/>
+
+[ACCESS REPOSITORY →](https://github.com/tharsan-10/secure_coding_review)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎣 Phishing Awareness Website
+
+A website focused on phishing and online fraud awareness.
+
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/Web_Security-0B3D30?style=flat-square"/>
+
+[ACCESS REPOSITORY →](https://github.com/tharsan-10/phishing_awareness_website)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 Student Registration System
+
+Student registration system using Java JDBC and MySQL.
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+
+[ACCESS REPOSITORY →](https://github.com/tharsan-10/StudentRegistrationSystem-JDBC)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ♻️ Smart Waste Collection
+
+Smart waste collection project.
+
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+
+[ACCESS REPOSITORY →](https://github.com/tharsan-10/smartwastecollection)
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 More Projects
+
+Explore my repositories for more development and cybersecurity work.
+
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+
+[EXPLORE ALL PROJECTS →](https://github.com/tharsan-10?tab=repositories)
+
+</td>
+</tr>
+</table>
+
 
 <!-- ==================== CONNECT ==================== -->
 <div align="center">
