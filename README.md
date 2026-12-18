@@ -5,33 +5,22 @@
 
 </div>
 
+
 <!-- ==================== PROFILE SCAN ==================== -->
 
 <div align="center">
 
-### `ABOUT ME // DEVELOPER PROFILE`
+### `01 // PROFILE SCAN`
 
-<p>
-  I'm K. Tharsan, a developer interested in building
-  practical web applications and exploring cybersecurity.
-</p>
+<img src="https://github.com/tharsan-10.png" width="150" alt="K. Tharsan's original profile picture" />
 
-<p>
-  Currently learning, experimenting, and improving my
-  skills through hands-on projects.
-</p>
+### `K. THARSAN`
 
-<table>
-<tr>
-<td align="center">🌐<br/><b>Web Development</b></td>
-<td align="center">🔐<br/><b>Cybersecurity</b></td>
-<td align="center">🤖<br/><b>Artificial Intelligence</b></td>
-</tr>
-</table>
+**Full Stack Developer | Cybersecurity Enthusiast**
 
 </div>
 
-```
+```yaml
 name: K. Tharsan
 username: tharsan-10
 role:
@@ -49,17 +38,14 @@ currently_learning:
 mission: Build useful and secure technology.
 ```
 
-</td>
-</tr>
-</table>
-
 <div align="center">
 
-`[ WEB DEVELOPMENT ]` &nbsp; ` [ CYBERSECURITY ]` &nbsp; `[ AI ]`
+`[ WEB DEVELOPMENT ]` &nbsp; `[ CYBERSECURITY ]` &nbsp; `[ AI ]`
 
 </div>
 
 ---
+
 
 <!-- ==================== CONTRIBUTION MATRIX ==================== -->
 <div align="center">
