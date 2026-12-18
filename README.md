@@ -6,21 +6,31 @@
 </div>
 
 <!-- ==================== PROFILE SCAN ==================== -->
+
+<div align="center">
+
+### `ABOUT ME // DEVELOPER PROFILE`
+
+<p>
+  I'm K. Tharsan, a developer interested in building
+  practical web applications and exploring cybersecurity.
+</p>
+
+<p>
+  Currently learning, experimenting, and improving my
+  skills through hands-on projects.
+</p>
+
 <table>
 <tr>
-<td width="38%" align="center" valign="middle">
+<td align="center">🌐<br/><b>Web Development</b></td>
+<td align="center">🔐<br/><b>Cybersecurity</b></td>
+<td align="center">🤖<br/><b>Artificial Intelligence</b></td>
+</tr>
+</table>
 
-### `01 // PROFILE SCAN`
+</div>
 
-<img src="https://github.com/tharsan-10.png" width="180" alt="Tharsan's GitHub avatar"/>
-
-```text
-┌─────────────────────────┐
-│  USER: THARSAN-10       │
-│  STATUS: BUILDING       │
-│  FIELD: SOFTWARE / SEC  │
-│  MODE: LEARN & CREATE   │
-└─────────────────────────┘
 ```
 
 </td>
