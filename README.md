@@ -32,13 +32,6 @@
 </div>
 
 ```
-
-</td>
-<td width="62%" valign="middle">
-
-### `SYSTEM IDENTITY`
-
-```yaml
 name: K. Tharsan
 username: tharsan-10
 role:
