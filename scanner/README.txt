@@ -1,0 +1,1 @@
+Profile scanner animation assets
