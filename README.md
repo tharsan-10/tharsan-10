@@ -110,7 +110,7 @@ mission: Build useful and secure technology.
 
 ### `06 // PROJECT ARCHIVE`
 
-</div>
+
 
 | Project | Description | Primary technology |
 |---|---|---|
@@ -119,7 +119,7 @@ mission: Build useful and secure technology.
 | [phishing_awareness_website](https://github.com/tharsan-10/phishing_awareness_website) | Website for phishing and online-fraud awareness | HTML |
 | [StudentRegistrationSystem-JDBC](https://github.com/tharsan-10/StudentRegistrationSystem-JDBC) | Student registration using JDBC and MySQL | Java / MySQL |
 | [smartwastecollection](https://github.com/tharsan-10/smartwastecollection) | Smart waste collection project | Jupyter Notebook |
-
+</div>
 ---
 
 <!-- ==================== CONNECT ==================== -->
