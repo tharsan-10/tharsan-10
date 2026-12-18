@@ -134,7 +134,6 @@ mission: Build useful and secure technology.
 <!-- ==================== PROJECT ARCHIVE ==================== -->
 <div align="center">
 
-### `06 // PROJECT ARCHIVE`
 
 
 ---
@@ -229,16 +228,37 @@ Explore my repositories for more development and cybersecurity work.
 <!-- ==================== CONNECT ==================== -->
 <div align="center">
 
-### `07 // ESTABLISH CONNECTION`
+
+---
+
+<div align="center">
+
+### `08 // ESTABLISH CONNECTION`
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=7CFFD0&center=true&vCenter=true&width=500&lines=BUILDING+THE+FUTURE;LEARNING+EVERY+DAY;SECURING+THE+DIGITAL+WORLD" alt="Typing animation"/>
+
+<br/>
 
 <a href="https://github.com/tharsan-10">
-  <img src="https://img.shields.io/badge/GitHub-tharsan--10-0B3D30?style=for-the-badge&logo=github&logoColor=7CFFD0" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-THARSAN--10-0B3D30?style=for-the-badge&logo=github&logoColor=7CFFD0"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:061A16,100:0B3D30&height=65&section=footer&text=BUILD%20%E2%80%A2%20LEARN%20%E2%80%A2%20SECURE&fontSize=18&fontColor=7CFFD0" width="100%" alt="Build, Learn, Secure"/>
+**`SYSTEM STATUS: ACTIVE`**
 
-<sub>Profile dashboard designed by K. Tharsan</sub>
+```text
+┌──────────────────────────────────────────┐
+│                                          │
+│   BUILD  //  LEARN  //  SECURE           │
+│                                          │
+│   THANK YOU FOR VISITING MY PROFILE      │
+│                                          │
+└──────────────────────────────────────────┘
+```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:061A16,100:0B3D30&height=75&section=footer&text=END%20OF%20TRANSMISSION&fontSize=18&fontColor=7CFFD0" width="100%" alt="End of transmission"/>
+
+<sub>Designed and maintained by K. Tharsan</sub>
 
 </div>
