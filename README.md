@@ -11,15 +11,7 @@
 <div align="center">
 
 ### `01 // PROFILE SCAN`
-
-<img src="https://github.com/tharsan-10.png" width="150" alt="K. Tharsan's original profile picture" />
-
-### `K. THARSAN`
-
-**Full Stack Developer | Cybersecurity Enthusiast**
-
 </div>
-
 ```yaml
 name: K. Tharsan
 username: tharsan-10
